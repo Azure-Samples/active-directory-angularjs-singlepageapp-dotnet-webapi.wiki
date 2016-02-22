@@ -5,7 +5,7 @@ If you've got a website at http://www.mysite.com which wants to access the API a
 
 App.js:
 
-    $locationProvider.html5Mode(true).hashPrefix('!');
+        $locationProvider.html5Mode(true).hashPrefix('!');
         var endpoints = {
             "https://www.whatever.com/myApi": "https://whatever.onmicrosoft.com/MyApi"
         }
